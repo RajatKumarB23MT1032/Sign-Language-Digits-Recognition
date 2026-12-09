@@ -6,22 +6,6 @@
 
 A deep learning project that recognizes hand signs representing digits from **0 to 9** using a Convolutional Neural Network (CNN). The project covers dataset exploration, preprocessing, model training and evaluation, PCA-based dimensionality reduction experiments, sample image prediction, and webcam verification.
 
-## Course Information
-
-- **Course:** Introduction to Machine Learning
-- **Course Code:** CSL2010
-- **Instructor:** Dr. Avinash Sharma
-- **Group:** 37
-- **Project:** Sign Language Digits Recognition
-
-## Team
-
-| Name | Roll Number |
-|---|---|
-| Jatin Purbia | B23CH1022 |
-| Anuj Trivedi | B23CH1006 |
-| Rajat Kumar | B23MT1032 |
-| Mayank Agrawal | B23ME1032 |
 
 ## Project Objective
 
